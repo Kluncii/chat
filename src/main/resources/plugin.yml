@@ -1,0 +1,15 @@
+name: SnowLeopard
+version: 1.0.0
+main: me.snow.leopard.SnowLeopardPlugin
+api-version: '1.21.11'
+commands:
+  bossshop:
+    description: Каталог крафтов
+  snowleopard:
+    description: Управление боссом
+    usage: /sl spawn [random|point|auto|x y z мир] | setspawn [x y z мир] | mode <random|fixed|player> | remove | give | reload
+    permission: snowleopard.admin
+    aliases: [sl]
+permissions:
+  snowleopard.admin:
+    default: op
